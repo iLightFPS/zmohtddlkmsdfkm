@@ -134,8 +134,43 @@
     "Oat flakes",
     "Oat bran"
   ],
-  "date": "2026-11-28",
+  "date": "2026-12-02",
   "list": [
+    {
+      "id": "5000127014084",
+      "name": "Flingor Cornflakes",
+      "company": "Kellogg's",
+      "ingredients": "Majs, KORNMALT, socker, salt, niacin, järn, vitamin B6, riboflavin, tiamin, folsyra, vitamin D, vitamin B12. Kan innehålla gluten från andra spannmål.",
+      "gluten": "Glutenfri [ Nej ]"
+    },
+    {
+      "id": "5059319023229",
+      "name": "Flingor Frosties",
+      "company": "Kellogg's",
+      "ingredients": "Majs, socker, KORNMALT, salt. Kan innehålla GLUTEN från andra spannmål, JORDNÖTTER.",
+      "gluten": "Glutenfri [ Nej ]"
+    },
+    {
+      "id": "5053827199667",
+      "name": "Flingor Tresor Milk Choco",
+      "company": "Kellogg's",
+      "ingredients": "Spannmålsmjöl /kornmel(55%)(VETE / HVEDE / HVETE, HAVRE, ris), fyllning med MJÖLKCHOKLAD / fylt med smak av MELKESJOKOLADE / fyld med smag af MÆLKECHOKOLADE(socker / sukker, vegetabiliska oljor / -oljer{solros / solsikke, raps / rapsfrø, palm}, MJÖLKCHOKLAD / MELKESJOKOLADE / MÆLKECHOKOLADE (9%){socker / sukker, kakaomassa, MJÖLKVASSLE / MELKEMASSE / MÆLKEVALLE-PULVER, MJÖLK / MELKE / MÆLKE-fett, HELMJÖLKS / HELMELKS / SØDMÆLKS-PULVER, kakaosmör}, glukossirap / glukosesirup, fettreducerat / fettredusert / fedtfattigt-kakaopulver, HELMJÖLKS / HELMELKS / SØDMÆLKS-PULVER, SKUMMJÖLK / SKUMMETMELK / SKUMMETMÆLKS-PULVER, emulgeringsmedel /emulgator{SOJA / SOYA-lecitin}, citronsyra / sitronsyre), socker / sukker, salt, färgämnen / farver / farger(annattoextrakt / annattoekstrakter / - norbixin, karotener / carotener), antioxidationsmedel / antioksidanter(askorbylpalmitat, alfa-tokoferol). VITAMINER: Riboflavin, tiamin / thiamin, vitamin B6, vitamin B12. Kan innehålla / Kan indeholde / Kan inneholde gluten från andra spannmål / gluten fra andre kornsorter / gluten fra andre kornprodukter, nötter / nøtter / nødder.",
+      "gluten": "Glutenfri [ Nej ]"
+    },
+    {
+      "id": "5059319024349",
+      "name": "Flingor Special K Red fruits",
+      "company": "Kellogg's",
+      "ingredients": "Ris (45%), FULLKORNSVETE (36%), socker, KORN (4.5%), frystorkad frukt (4.5%)(jordgubbar, körsbär, tranbär), mältat KORNMJÖL, salt, KORNMALTEXTRAKT, niacin, järn, riboflavin, tiamin, vitamin B6, folsyra, vitamin D, vitamin B12. Kan innehålla gluten från andra spannmål, mjölk, soja.",
+      "gluten": "Glutenfri [ Nej ]"
+    },
+    {
+      "id": "5053827153935",
+      "name": "Flingor Special K Classic",
+      "company": "Kellogg's",
+      "ingredients": "Ris (49%), FULLKORNSVETE (39%), socker, KORN(5%), mältat KORNMJÖL, KORNMALT, salt. Kan innehålla: gluten från andra spannmål, mjölk.",
+      "gluten": "Glutenfri [ Nej ]"
+    },
     {
       "id": "7350113940018",
       "name": "Hummus Chili",
