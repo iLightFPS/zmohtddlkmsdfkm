@@ -134,8 +134,22 @@
     "Oat flakes",
     "Oat bran"
   ],
-  "date": "2026-12-02",
+  "date": "2026-12-13",
   "list": [
+    {
+      "id": "7310155803771",
+      "name": "Barbecuesås Original",
+      "company": "Johnny's",
+      "ingredients": "Vatten, socker, äppeljuicekoncentrat, tomatpuré, balsamvinäger/balsamico, sirap, mod. stärkelse/stivelse, chipotle/røgt chili, SENAPSFRÖ/SENNEPSFRØ, ättika/eddike, SOJABÖNOR/SOJABØNNER/SOYABØNNER, majsmjöl, färgämne/farve (sockerkulör), glukossirap, maltvinäger/ malteddike, aromer, lökextrakt/løgekstrakt, citronjuicekoncentrat, rapsolja, salt, kryddor (bl.a kanel, koriander, chili, vitlök/hvidløg) fettreducerat kakaopulver, stabiliseringsmedel (E415), konserveringsmedel (E202, E211).",
+      "gluten": "Glutenfri [ Nej ]"
+    },
+    {
+      "id": "7310532115725",
+      "name": "Linschips Sourcream & Onion",
+      "company": "Estrella",
+      "ingredients": "Linsmjöl (37%), rismjöl, majsmjöl, solros- och rapsolja i varierande proportioner, kryddblandning (lökpulver (gul lök, rödlök, ramslök), maltodextrin, salt, socker, jästextrakt, vitlök, druvsocker, syror (mjölksyra, citronsyra), paprika, naturlig arom), ärtstärkelse, potatisstärkelse, kaliumklorid, grönpepparpulver. Kan innehålla MJÖLK och SOJA.",
+      "gluten": "Glutenfri [ Ja ]"
+    },
     {
       "id": "5000127014084",
       "name": "Flingor Cornflakes",
