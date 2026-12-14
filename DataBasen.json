@@ -134,8 +134,29 @@
     "Oat flakes",
     "Oat bran"
   ],
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "list": [
+    {
+      "id": "7311870652187",
+      "name": "Smör & Rapsolja Flytande",
+      "company": "Arla Köket®",
+      "ingredients": "Rapsolja (67%), SKUMMJÖLK, SMÖROLJA (8%), sheaolja, kokosolja, mjölksyrakultur, salt, emulgeringsmedel (lecitin), vitamin A och D, naturlig arom.",
+      "gluten": "Glutenfri [ Ja ]"
+    },
+    {
+      "id": "8719200007772",
+      "name": "Margarin Flytande Culinesse",
+      "company": "Milda",
+      "ingredients": "rapsolja, vatten, vegetabiliskt fett (fullhärdad rapsolja), salt (1%), emulgator (solros- och SOJALECITIN), syra (citronsyra), naturlig arom, färgämne (naturlig karoten), vitamin A, vitamin D.",
+      "gluten": "Glutenfri [ Ja ]"
+    },
+    {
+      "id": "7300156486530",
+      "name": "Flytande Smör & rapsolja",
+      "company": "Coop",
+      "ingredients": "Rapsolja 70 %, vatten, SMÖROLJA 7,5%, salt, härdad rapsolja, emulgeringsmedel (E 472c, E 471 (vegetabiliskt), E 322), SKUMMJÖLKSPULVER , arom, A- och D-vitamin.",
+      "gluten": "Glutenfri [ Ja ]"
+    },
     {
       "id": "7310155803771",
       "name": "Barbecuesås Original",
@@ -2882,7 +2903,7 @@
     },
     {
       "id": "7300156486516",
-      "name": "Flytande Margarin 500ml",
+      "name": "Flytande Margarin",
       "company": "Coop",
       "ingredients": "Rapsolja, vatten, fullhärdad rapsolja, salt, emulgeringsmedel (E 471, E 472c (vegetabiliska)), arom, färgämne (E 160a), A- och D-vitamin.",
       "gluten": "Glutenfri [ Ja ]"
